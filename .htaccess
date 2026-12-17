@@ -6,6 +6,12 @@ Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; prelo
 RewriteEngine on
 ErrorDocument 404 /404.html
 
+# Keep the blog URLs clean while serving the existing .html files.
+RewriteRule ^blog/?$ blog.html [END]
+RewriteRule ^blog/([^/.]+)/?$ blog/$1.html [END]
+
 # Invite link
-Redirect 301 /invite https://discord.com/invite/vdqtvuzumJ
+Redirect 301 /resources https://docs.google.com/document/d/1-1Z7KYtcjrxwvMOy3Luwt6ICnCpt5sgNTrYGPZtW_yk/edit?tab=t.0
 Redirect 301 /artists /artists.html
+Redirect 301 /invite https://discord.com/invite/vdqtvuzumJ
+
