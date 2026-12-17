@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="referrer" content="same-origin">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2210 0 100 100%22><text y=%22.90em%22 font-size=%2290%22>🏳️‍⚧️</text></svg>"></link>
+    <meta name="description" content="Trans Day of Remembrance 2026 — A message from Trans MN.">
+    <title>Trans Day of Remembrance 2026 | Trans MN</title>
+</head>
+<body>
+    <div id="menu">
+        <div id="menu-bar">
+            <img id="menu-artwork" width="100%" src="../media/stills/menu-bar-cropped.png" alt="Trans MN menu" usemap="#menu-map" />
+            <map name="menu-map" id="menu-map">
+                <area shape="rect" coords="160,95,1015,390" href="../index.html" alt="Home" />
+                <area shape="rect" coords="1150,95,1415,390" href="../blog.html" alt="Blog" />
+                <area shape="rect" coords="1540,95,2780,390" href="https://docs.google.com/document/d/1-1Z7KYtcjrxwvMOy3Luwt6ICnCpt5sgNTrYGPZtW_yk/edit?tab=t.0" alt="Community Resources" />
+                <area shape="rect" coords="2910,95,3280,390" href="../artists.html" alt="Artists" />
+                <area shape="rect" coords="3450,95,3705,390" href="https://transmn.org/invite" alt="Discord" />
+            </map>
+        </div>
+    </div>
+    <div id="main-body">
+        <div id="blog-banner" aria-label="Trans MN blog banner">
+            <img src="../media/stills/Banner Cropped no BG.png" alt="" />
+            <div id="logo">
+                <img src="../media/stills/Logo 3D Shadow.png" alt="Trans MN" />
+            </div>
+        </div>
+
+        <main id="blog-article-section" aria-labelledby="blog-article-title">
+            <img id="blog-article-box-image" src="../media/stills/Blog Box.png" alt="" />
+            <article class="blog-article">
+                <img class="blog-article-image" src="../media/stills/TDOR.jpg" alt="Trans Day of Remembrance 2026" />
+
+                <header class="blog-article-header">
+                    <div class="blog-article-heading">
+                        <img class="blog-leaf" src="../media/stills/Leaf.png" alt="" />
+                        <div>
+                            <h1 id="blog-article-title">Trans Day of Remembrance 2026</h1>
+                            <p class="blog-article-byline">nefy</p>
+                        </div>
+                    </div>
+                    <time datetime="2026-11-20">20 November, 2026</time>
+                </header>
+
+                <div class="blog-article-body">
+                    <p>It is Trans Day of Remembrance. To those in this space who have lost someone they loved and to those who have grappled with their demons, please be kind to yourself today.</p>
+                    <p>You matter. You're allowed to take up space. You need to.</p>
+                    <p>We exist in the pockets of a hateful world and create our joys and loves and with that, we make the world that much better for those who follow us. It is all we can do to laugh amongst each other and cherish those we have.</p>
+                    <p>I hope the space has been helpful for those who have needed it. Thank you all. Love you.</p>
+                </div>
+
+                <p class="blog-article-tags">Tags: <span>Community</span></p>
+                <a class="blog-article-back" href="../blog.html">← Back to all posts</a>
+            </article>
+        </main>
+
+        <div id="footer">
+            <img width="100%" src="../media/stills/Footer.png" alt="footer" />
+        </div>
+        <footer>
+            <div>
+                <a href="https://github.com/dspoerr/transmn-website">Github</a>
+                •
+                <a href="https://transmn.org/invite">Discord</a>
+            </div>
+            <div>Copyright(c) 2026. All Trans Rights Reserved.</div>
+        </footer>
+    </div>
+
+    <script>
+        (() => {
+            const image = document.getElementById("menu-artwork");
+            const areas = document.querySelectorAll("#menu-map area");
+            const referenceWidth = 3814;
+            const referenceHeight = 514;
+
+            function resizeMapAreas() {
+                const scaleX = image.clientWidth / referenceWidth;
+                const scaleY = image.clientHeight / referenceHeight;
+                const referenceCoords = [
+                    [160,95,1015,390], [1150,95,1415,390],
+                    [1540,95,2780,390], [2910,95,3280,390],
+                    [3450,95,3705,390]
+                ];
+
+                areas.forEach((area, index) => {
+                    area.coords = referenceCoords[index]
+                        .map((coordinate, position) => Math.round(coordinate * (position % 2 === 0 ? scaleX : scaleY)))
+                        .join(",");
+                });
+            }
+
+            image.addEventListener("load", resizeMapAreas);
+            new ResizeObserver(resizeMapAreas).observe(image);
+            resizeMapAreas();
+        })();
+    </script>
+</body>
+</html>

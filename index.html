@@ -9,76 +9,107 @@
     <title>Trans MN Discord Server</title>
 </head>
 <body>
-    <div id="menu-bar">
-        <img img width="1920px" src="media/stills/menubar.png" alt="anImage" usemap="#menu-bar-map"/>
-        <map name="menu-bar-map">
-            <area shape="rect" coords="350,25,650,125" href="index.html" alt="home">
-            <area shape="rect" coords="700,50,800,100" href="404.html" alt="blog">
-            <area shape="rect" coords="850,50,1250,100" href="https://docs.google.com/document/d/1-1Z7KYtcjrxwvMOy3Luwt6ICnCpt5sgNTrYGPZtW_yk/edit?tab=t.0" alt="blog">
-            <area shape="rect" coords="1300,50,1400,100" href="404.html" alt="blog">
-            <area shape="rect" coords="1475,50,1550,100" href="https://transmn.org/invite" alt="blog">
-        </map> 
+    <div id="menu">
+        <div id="menu-bar">
+            <img id="menu-artwork" width="100%" src="media/stills/menu-bar-cropped.png" alt="Trans MN menu" usemap="#menu-map" />
+            <map name="menu-map" id="menu-map">
+                <area shape="rect" coords="160,95,1015,390" href="index.html" alt="Home" />
+                <area shape="rect" coords="1150,95,1415,390" href="blog.html" alt="Blog" />
+                <area shape="rect" coords="1540,95,2780,390" href="https://docs.google.com/document/d/1-1Z7KYtcjrxwvMOy3Luwt6ICnCpt5sgNTrYGPZtW_yk/edit?tab=t.0" alt="Community Resources" />
+                <area shape="rect" coords="2910,95,3280,390" href="artists.html" alt="Artists" />
+                <area shape="rect" coords="3450,95,3705,390" href="https://transmn.org/invite" alt="Discord" />
+            </map>
+        </div>
     </div>
-    <div class="main-body">
-        <div class="header">
-            <div class="transmn-logo">
-                <img width="650px" src="media/stills/Logo 3D Shadow.png"> 
+    <div id="main-body">
+        <div id="banner">
+            <img img width="100%" src="media/stills/banner-fixed.png" alt="banner" />
+            <div id="logo">
+                <img img src="media/stills/Logo 3D Shadow.png" alt="logo" />
             </div>
-            <div class="content-box">
-                <div class="content-container">
-                    <div class="mission-statement">
-                        <div id="mission-statement-leaf">
-                            <img height="40rem" src="media/stills/Leaf.png">
-                        </div>
-                        <div class="mission-statement-header">
-                            <h2>Mission Statement</h2>
-                        </div>
+        </div>
+        <div id="about-section">
+            <img id="about-box-image" src="media/stills/About Box.png" alt="About section background" />
+            <h1 id="about-title">About</h1>
+            <div id="mission-statement">
+                <div id="mission-statement-header">
+                    <div id="mission-statement-leaf">
+                        <img src="media/stills/Leaf.png" alt="" />
                     </div>
-                    <div id="mission-statement-body">
-                        <h3>Trans MN is an online community exclusively through Discord, created with the goal to foster community among trans adults throughout the state of Minnesota.
-                        </h3>
-                        <h3>There are a variety of groups throughout the state and in nearby states that Trans MN seeks to work with in order to provide more options for connectivity for 
-                            and help build community. The statewide focus is important to provide space for folks in places that may otherwise not have other avenutes for support.</h3>
+                    <div id="mission-statement-header-text">
+                        <h2>Mission Statement</h2>
+                    </div>
+                </div>
+                <div id="mission-statement-body-text">
+                    <p>Trans MN is an online community exclusively through Discord, created with the goal to foster community among trans adults throughout the state of Minnesota.
+There are a variety of groups throughout the state and in nearby states that Trans MN seeks to work with in order to provide more options for connectivity for and help build community. The statewide focus is important to provide space for folks in places that may otherwise not have other avenutes for support.
+Finally, given its status as a mixed space, Trans MN seeks to uplift all gender identities and fight against trans-sexism. Regardless of expression, you should not feel unsafe or uncomfortable to participate here.</p></div>
+            </div>
+            <div id="why-join">
+                <div id="why-join-header">
+                    <div id="why-join-leaf">
+                        <img src="media/stills/Leaf.png" alt="" />
+                    </div>
+                    <div id="why-join-header-text">
+                        <h2>Why Join?</h2>
+                    </div>
+                </div>
+                <div id="why-join-body-text"><p>Trans MN is a revolving door, temporary or permanent, for folks seeking community, communal advice on medical or HRT related questions, or requests for resources and mutual aid.</p></div>
+            </div>
+            <div id="ways-to-connect">
+                <div id="ways-to-connect-header">
+                    <div id="ways-to-connect-leaf">
+                        <img src="media/stills/Leaf.png" alt="" />
+                    </div>
+                    <div id="ways-to-connect-header-text">
+                        <h2>Ways to Connect</h2>
+                    </div>
+                </div>
+                <div id="ways-to-connect-body-text"><p>For right now, Discord is the main place to connect! If Discord isn't your thing, or you have some questions, reach out to nefy@transmn.org.</p></div>
+            </div>
+        </div>
+        <div id="footer">
+            <img img width="100%" src="media/stills/Footer.png" alt="footer" />
+        </div>
+        <footer>
+            <div>
+            <a href="https://github.com/dspoerr/transmn-website">Github</a>
+            •
+            <a href="https://transmn.org/invite">Discord</a>
+            </div>
+            <div>
+                Copyright(c) 2026. All Trans Rights Reserved.
+        </footer>
+    </div>
+    <script>
+        (() => {
+            const image = document.getElementById("menu-artwork");
+            const areas = document.querySelectorAll("#menu-map area");
+            const referenceWidth = 3814;
+            const referenceHeight = 514;
 
-                        <h3>Finally, given its status as a mixed space, Trans MN seeks to uplift all gender identities and fight against trans-sexism. Regardless of expression, you should
-                            not feel unsafe or uncomfortable to participate here.</h3>
-                    </div>
-                    <div class="why-join">
-                        <div id="why-join-leaf">
-                            <img height="40rem" src="media/stills/Leaf.png">
-                        </div>
-                        <div class="why-join-header">
-                            <h2>Why Join?</h2>
-                        </div>
-                    </div>
-                    <div id="why-join-body">
-                        <h3>Trans MN is a revolving door, temporary or permanent, for folks seeking community, communal advice on medical or HRT related questions, or requests for resources and mutual aid.</h3>
-                    </div>
-                    <div class="ways-to-connect">
-                        <div id="ways-to-connect-leaf">
-                            <img height="40rem" src="media/stills/Leaf.png">
-                        </div>
-                        <div class="mways-to-connect-header">
-                            <h2>Ways to Connect</h2>
-                        </div>
-                    </div>
-                    <div id="ways-to-connect-body">
-                        <h3>For right now, Discord is the main place to connect! If Discord isn't your thing, or you have some questions, reach out to nefy@transmn.org.</h3>
-                    </div>
-                </div>            
-            </div>
-        </div>
-        <div class="footer">
-        </div>
-    </div>  
-    <footer>
-        <div>
-        <a href="https://github.com/dspoerr/transmn-website">Github</a>
-        •
-        <a href="/invite">Discord</a>
-        </div>
-        <div>
-            Copyright(c) 2025. All Trans Rights Reserved.
-    </footer>
+            function resizeMapAreas() {
+                const scaleX = image.clientWidth / referenceWidth;
+                const scaleY = image.clientHeight / referenceHeight;
+                const referenceCoords = [
+                    [160, 95, 1015, 390],
+                    [1150, 95, 1415, 390],
+                    [1540, 95, 2780, 390],
+                    [2910, 95, 3280, 390],
+                    [3450, 95, 3705, 390]
+                ];
+
+                areas.forEach((area, index) => {
+                    area.coords = referenceCoords[index]
+                        .map((coordinate, position) => Math.round(coordinate * (position % 2 === 0 ? scaleX : scaleY)))
+                        .join(",");
+                });
+            }
+
+            image.addEventListener("load", resizeMapAreas);
+            new ResizeObserver(resizeMapAreas).observe(image);
+            resizeMapAreas();
+        })();
+    </script>
 </body>
 </html>
