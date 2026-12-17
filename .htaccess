@@ -8,3 +8,4 @@ ErrorDocument 404 /404.html
 
 # Invite link
 Redirect 301 /invite https://discord.com/invite/vdqtvuzumJ
+Redirect 301 /artists /artists.html
